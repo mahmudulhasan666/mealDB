@@ -1,5 +1,5 @@
 import { Stack } from "expo-router";
-
+//hlw
 export default function RootLayout(){
   return(
     <Stack>
@@ -9,3 +9,7 @@ export default function RootLayout(){
     </Stack>
   );
 }
+
+
+//hlw
+
